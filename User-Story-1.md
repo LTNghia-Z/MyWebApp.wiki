@@ -18,15 +18,15 @@ Mã PHP được đặt trong cặp thẻ:
 ```
 
 Biến trong PHP bắt đầu bằng ký hiệu $, ví dụ:
-
+```
 $name = "Nghia";
 $age = 21;
-
+```
 
 In dữ liệu ra màn hình:
-
+```
 echo "Xin chào $name";
-
+```
 
 PHP không phân biệt chữ hoa và chữ thường với từ khóa (nhưng biến thì phân biệt).
 
@@ -37,34 +37,34 @@ Kết thúc câu lệnh bằng dấu ;.
 PHP hỗ trợ đầy đủ các cấu trúc điều khiển (control structures) như các ngôn ngữ lập trình khác:
 
 Điều kiện (if – else if – else)
-
+```
 if ($age >= 18) {
     echo "Bạn đã trưởng thành";
 } else {
     echo "Bạn chưa đủ tuổi";
 }
-
+```
 
 Cấu trúc switch
-
+```
 switch($day) {
     case "Mon": echo "Thứ Hai"; break;
     case "Tue": echo "Thứ Ba"; break;
     default: echo "Ngày khác";
 }
-
+```
 
 Vòng lặp:
-
+```
 for
 
 for ($i = 1; $i <= 5; $i++) {
     echo $i;
 }
-
+```
 
 while và do…while
-
+```
 foreach (chạy qua mảng hoặc danh sách)
 
 # 4. Hàm (Functions) trong PHP
@@ -72,12 +72,12 @@ foreach (chạy qua mảng hoặc danh sách)
 Hàm dùng để gom nhóm các đoạn code tái sử dụng.
 
 Định nghĩa hàm:
-
+```
 function xinChao($ten) {
     return "Xin chào, " . $ten;
 }
 echo xinChao("Dat");
-
+```
 
 PHP cũng có nhiều hàm dựng sẵn (built-in functions) như:
 
