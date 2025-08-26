@@ -10,7 +10,7 @@ PHP có thể nhúng trực tiếp vào mã HTML.
 
 Ngày nay, PHP là nền tảng cho nhiều hệ thống lớn như WordPress, Laravel, Drupal, Joomla, Magento...
 
-#2. Cú pháp PHP
+# 2. Cú pháp PHP
 
 Mã PHP được đặt trong cặp thẻ:
 
@@ -34,7 +34,7 @@ PHP không phân biệt chữ hoa và chữ thường với từ khóa (nhưng b
 
 Kết thúc câu lệnh bằng dấu ;.
 
-#3. Cấu trúc điều khiển trong PHP
+# 3. Cấu trúc điều khiển trong PHP
 
 PHP hỗ trợ đầy đủ các cấu trúc điều khiển (control structures) như các ngôn ngữ lập trình khác:
 
@@ -69,7 +69,7 @@ while và do…while
 
 foreach (chạy qua mảng hoặc danh sách)
 
-#4. Hàm (Functions) trong PHP
+# 4. Hàm (Functions) trong PHP
 
 Hàm dùng để gom nhóm các đoạn code tái sử dụng.
 
