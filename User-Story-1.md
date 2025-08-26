@@ -6,18 +6,16 @@ Ban đầu ra mắt năm 1994 bởi Rasmus Lerdorf.
 
 PHP có thể nhúng trực tiếp vào mã HTML.
 
-Được sử dụng rộng rãi nhờ dễ học, miễn phí, mã nguồn mở và có cộng đồng hỗ trợ lớn.
-
 Ngày nay, PHP là nền tảng cho nhiều hệ thống lớn như WordPress, Laravel, Drupal, Joomla, Magento...
 
 # 2. Cú pháp PHP
 
 Mã PHP được đặt trong cặp thẻ:
-
+'''
 <?php 
    // code
 ?>
-
+'''
 
 Biến trong PHP bắt đầu bằng ký hiệu $, ví dụ:
 
