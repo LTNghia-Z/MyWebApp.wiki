@@ -64,7 +64,7 @@ for ($i = 1; $i <= 5; $i++) {
 ```
 
 while và do…while
-```
+
 foreach (chạy qua mảng hoặc danh sách)
 
 # 4. Hàm (Functions) trong PHP
