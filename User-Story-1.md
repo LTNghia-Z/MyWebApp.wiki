@@ -55,9 +55,8 @@ switch($day) {
 ```
 
 Vòng lặp:
-```
 for
-
+```
 for ($i = 1; $i <= 5; $i++) {
     echo $i;
 }
@@ -87,7 +86,7 @@ Xử lý mảng: array_push(), count()
 
 Xử lý ngày giờ: date(), time()
 
-5. Vai trò của PHP trong phát triển ứng dụng web
+#5. Vai trò của PHP trong phát triển ứng dụng web
 
 PHP là ngôn ngữ server-side phổ biến nhất cho lập trình web động.
 
