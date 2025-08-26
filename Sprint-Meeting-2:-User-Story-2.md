@@ -2,6 +2,5 @@
 ```
 composer create-project laravel/laravel myapp
 ```
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f2f85367-cb53-4310-8ffd-b58a26eaa8c3" />
-
+<img width="1679" height="830" alt="image" src="https://github.com/user-attachments/assets/73dee8b2-db5c-4154-bfc9-43378855878c" />
 
