@@ -11,11 +11,11 @@ Ngày nay, PHP là nền tảng cho nhiều hệ thống lớn như WordPress, L
 # 2. Cú pháp PHP
 
 Mã PHP được đặt trong cặp thẻ:
-'''
+```
 <?php 
    // code
 ?>
-'''
+```
 
 Biến trong PHP bắt đầu bằng ký hiệu $, ví dụ:
 
