@@ -4,6 +4,8 @@
 
 - Mỗi đối tượng (instance) của model tương ứng với một dòng (record/row) trong bảng.
 ví dụ:
+php artisan make:model Customer 
+
 code
 ```
 class Customer extends Model
@@ -12,8 +14,6 @@ class Customer extends Model
 }
 ```
 # Migration: quản lý cấu trúc database theo dạng version (giống Git cho database).
-
-Eloquent ORM: làm việc với dữ liệu theo hướng đối tượng thay vì viết nhiều câu SQL.
 
 ### Khái niệm: Migration cho phép bạn định nghĩa cấu trúc bảng bằng PHP code thay vì viết trực tiếp SQL.
 
@@ -27,7 +27,7 @@ Eloquent ORM: làm việc với dữ liệu theo hướng đối tượng thay v
 
 # Eloquent ORM
 
-## Khái niệm: Eloquent ORM là lớp trung gian giúp thao tác dữ liệu bằng mô hình (Model).
+## Khái niệm: Eloquent ORM là lớp trung gian giúp thao tác dữ liệu bằng mô hình (Model) thay vì viết nhiều câu SQL.
 
 Mỗi bảng trong database tương ứng với một Model trong Laravel.
 
