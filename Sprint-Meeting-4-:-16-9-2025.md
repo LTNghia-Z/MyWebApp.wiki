@@ -3,8 +3,6 @@
 - Model là một class đại diện cho một bảng (table) trong cơ sở dữ liệu.
 
 - Mỗi đối tượng (instance) của model tương ứng với một dòng (record/row) trong bảng.
-
-- Laravel sử dụng Eloquent ORM để ánh xạ (mapping) model ↔ bảng dữ liệu.
 ví dụ:
 code
 ```
