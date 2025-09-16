@@ -3,8 +3,8 @@
 - Model là một class đại diện cho một bảng (table) trong cơ sở dữ liệu.
 
 - Mỗi đối tượng (instance) của model tương ứng với một dòng (record/row) trong bảng.
-Ví dụ:
-Php artisan make:model Customer 
+
+Ví dụ: Php artisan make:model Customer 
 
 code
 ```
@@ -24,6 +24,29 @@ class Customer extends Model
 - Dễ chia sẻ với team: chỉ cần chạy php artisan migrate để tạo bảng.
 
 - Hỗ trợ rollback (quay lại trạng thái trước đó).
+Ví dụ: php artisan make:migration create_customers_table
+code
+```
+new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('customers', function (Blueprint $table) {
+            $table->id();
+            $table->string('name');
+            $table->string('email')->unique(); 
+            $table->string('phone')->nullable();
+            $table->string('address')->nullable();
+            $table->timestamps(); 
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('customers');
+    }
+};
+```
 
 # Eloquent ORM
 
