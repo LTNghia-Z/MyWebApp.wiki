@@ -1,6 +1,19 @@
-# Laravel cung cấp cơ chế mạnh mẽ để làm việc với cơ sở dữ liệu:
+## User Story 8 :
+# Model
+- Model là một class đại diện cho một bảng (table) trong cơ sở dữ liệu.
 
-## User Story 8 : Migration: quản lý cấu trúc database theo dạng version (giống Git cho database).
+- Mỗi đối tượng (instance) của model tương ứng với một dòng (record/row) trong bảng.
+
+- Laravel sử dụng Eloquent ORM để ánh xạ (mapping) model ↔ bảng dữ liệu.
+ví dụ:
+code
+```
+class Customer extends Model
+{
+    protected $fillable = ['name','email','phone','address'];
+}
+```
+# Migration: quản lý cấu trúc database theo dạng version (giống Git cho database).
 
 Eloquent ORM: làm việc với dữ liệu theo hướng đối tượng thay vì viết nhiều câu SQL.
 
