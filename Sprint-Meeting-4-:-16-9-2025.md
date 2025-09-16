@@ -53,11 +53,27 @@ new class extends Migration
 ## Khái niệm: Eloquent ORM là lớp trung gian giúp thao tác dữ liệu bằng mô hình (Model) thay vì viết nhiều câu SQL.
 
 Mỗi bảng trong database tương ứng với một Model trong Laravel.
+1. key-generate
+php artisan key:generate
 
-- Quan hệ trong Eloquent:
+```
 
-+ One to One: 1 user có 1 profile.
+```
+2. Migrate
+php artisan migrate
+```
 
-+ One to Many: 1 user có nhiều bài viết.
+```
+3. Db:seed
+Lưu dữ liệu vào bảng
+```
+Customer::create([
+    'name' => 'Lại Tuấn Nghĩa',
+    'email' => 'Nghia123@gmail.com',
+    'phone' => '0952740486',
+    'address' => 'Mỹ Đình, Hà Nội'
+]);
+```
+php artisan db:seed
+Tổng kết: chụp màn hình
 
-+ Many to Many: nhiều user có thể thuộc nhiều nhóm.
