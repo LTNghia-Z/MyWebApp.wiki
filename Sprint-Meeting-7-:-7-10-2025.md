@@ -41,6 +41,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ApiController;
 
 Route::get('/products', [ApiController::class, 'jsonGetProducts']);
+Route::post('/products', [ApiController::class, 'jsonInputPostProduct']);
 
 ```
 
