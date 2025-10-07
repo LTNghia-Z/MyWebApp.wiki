@@ -18,8 +18,22 @@ class ApiController extends Controller
         $products = Product::all();
         return response()->json($products);
     }
+    public function jsonInputPostProduct(Request $request) {
+        $jsonProductsInput = file_get_contents('php://input');
+        $productsJson = json_decode($jsonProductsInput);
+        
+        echo $productsJson->name;
+        echo $productsJson->price;
+    
+        return response()->json([
+            'json post success' => true,
+            'name' => $productsJson->name,
+            'price' => $productsJson->price
+        ]);
+    }
 }
 ```
+
 ```
 <?php
 
