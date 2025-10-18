@@ -242,7 +242,7 @@ class OrderController extends Controller
         $order->delete();
         return response()->json(['message' => 'Order deleted successfully'], 200);
     }
-
+```
 <img width="1124" height="630" alt="image" src="https://github.com/user-attachments/assets/438ed545-1a31-4df3-85b8-9ac18f16a3d8" />
 
 
