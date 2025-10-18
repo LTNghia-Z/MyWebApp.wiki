@@ -7,13 +7,6 @@
 Cho phép xử lý yêu cầu theo GET, POST, và các phương thức HTTP khác → tùy ý trong thiết kế ứng dụng.
 
 Giúp xây dựng các ứng dụng theo mô hình MVC một cách rõ ràng và có cấu trúc.
-```
-Route::get('/login', [AuthController::class, 'showLoginForm'])->name('login');
-Route::post('/login', [AuthController::class, 'login']);
-Route::get('/register', [AuthController::class, 'showRegisterForm'])->name('register');
-Route::post('/register', [AuthController::class, 'register']);
-Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
-```
 
 **Trong khóa học, ta sẽ học cách:**
 - Định nghĩa route đơn giản (closure hoặc view).
@@ -23,6 +16,13 @@ Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
 - Gắn route với phương thức controller.
 
 - Tạo route có tên để thuận tiện khi generate URL.
+```
+Route::get('/login', [AuthController::class, 'showLoginForm'])->name('login');
+Route::post('/login', [AuthController::class, 'login']);
+Route::get('/register', [AuthController::class, 'showRegisterForm'])->name('register');
+Route::post('/register', [AuthController::class, 'register']);
+Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
+```
 
 # User Story 6 : Controllers in Laravel
 **Nội dung chính :**
