@@ -90,6 +90,8 @@ class AccountController extends Controller
     }
 }
 ```
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/01b7172b-a676-4d88-a03c-5bd2af384d19" />
+
 CURD Food
 ```
 <?php
@@ -153,6 +155,7 @@ class FoodController extends Controller
 }
 
 ```
+<img width="1115" height="696" alt="image" src="https://github.com/user-attachments/assets/6401f41c-0a01-4e06-8d33-6875612e8660" />
 CURD đơn hàng
 ```
 <?php
@@ -237,8 +240,8 @@ class OrderController extends Controller
         $order->delete();
         return response()->json(['message' => 'Order deleted successfully'], 200);
     }
-}
 
-```
+<img width="1124" height="630" alt="image" src="https://github.com/user-attachments/assets/438ed545-1a31-4df3-85b8-9ac18f16a3d8" />
+
 
 
