@@ -9,38 +9,47 @@ Ví dụ: Php artisan make:model Customer
 code
 Model Account
 ```
+<?php
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
-use Illuminate\Database\Eloquent\Casts\Attribute;
+use Illuminate\Notifications\Notifiable;
 
 class Account extends Authenticatable
 {
-    use HasFactory;
+    use HasFactory, Notifiable;
+
+    protected $table = 'accounts'; // Tên bảng
+    protected $primaryKey = 'id'; // Khóa chính
 
     protected $fillable = [
         'username',
         'email',
         'password',
-        'phone',
         'address',
+        'phone'
     ];
 
-    protected $hidden = ['password'];
+    protected $hidden = [
+        'password',
+    ];
 
     protected $casts = [
-        'address' => 'array', // Laravel sẽ tự chuyển JSON ↔ array
+        'address' => 'array', // Chuyển JSON về mảng PHP
     ];
 
-    public function orders() {
-        return $this->hasMany(Order::class);
+    public function orders()
+    {
+        return $this->hasMany(Order::class, 'account_id', 'id');
     }
 }
 
 ```
 Model Food
 ```
+<?php
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -50,22 +59,28 @@ class Food extends Model
 {
     use HasFactory;
 
+    protected $table = 'foods';
+    protected $primaryKey = 'id';
+
     protected $fillable = [
         'food_name',
-        'food_price',
         'food_type',
+        'food_price',
         'food_description',
-        'food_image',
+        'food_image'
     ];
 
-    public function orderItems() {
-        return $this->hasMany(OrderItem::class);
+    public function orders()
+    {
+        return $this->hasMany(Order::class, 'food_id', 'id');
     }
 }
 
 ```
 Model Order
 ```
+<?php
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -75,30 +90,43 @@ class Order extends Model
 {
     use HasFactory;
 
+    protected $table = 'orders';
+    protected $primaryKey = 'id';
+
     protected $fillable = [
         'account_id',
         'total_price',
         'status',
         'address',
-        'phone',
+        'phone'
     ];
 
     protected $casts = [
-        'address' => 'array',
+        'address' => 'array', // Tự động chuyển JSON thành mảng
     ];
 
-    public function account() {
-        return $this->belongsTo(Account::class);
+    /**
+     * 🔗 Một đơn hàng thuộc về một khách hàng (Account)
+     */
+    public function account()
+    {
+        return $this->belongsTo(Account::class, 'account_id', 'id');
     }
 
-    public function orderItems() {
-        return $this->hasMany(OrderItem::class);
+    /**
+     * 🍽️ Một đơn hàng có nhiều món ăn (OrderItem)
+     */
+    public function orderItems()
+    {
+        return $this->hasMany(OrderItem::class, 'order_id', 'id');
     }
 }
 
 ```
 Model OrderItem 
 ```
+<?php
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -108,21 +136,40 @@ class OrderItem extends Model
 {
     use HasFactory;
 
+    protected $table = 'order_items';
+
     protected $fillable = [
         'order_id',
         'food_id',
         'quantity',
-        'price',
+        'price'
     ];
 
-    public function order() {
-        return $this->belongsTo(Order::class);
+    /**
+     * Một OrderItem thuộc về một đơn hàng (Order)
+     */
+    public function order()
+    {
+        return $this->belongsTo(Order::class, 'order_id', 'id');
     }
 
-    public function food() {
-        return $this->belongsTo(Food::class);
+    /**
+     * Một OrderItem thuộc về một món ăn (Food)
+     */
+    public function food()
+    {
+        return $this->belongsTo(Food::class, 'food_id', 'id');
+    }
+
+    /**
+     * Tính tổng giá tiền của món (quantity * price)
+     */
+    public function getTotalPriceAttribute()
+    {
+        return $this->quantity * $this->price;
     }
 }
+
 
 ```
 # Migration: quản lý cấu trúc database theo dạng version (giống Git cho database).
