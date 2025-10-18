@@ -55,15 +55,8 @@ new class extends Migration
 Mỗi bảng trong database tương ứng với một Model trong Laravel.
 1. key-generate
 php artisan key:generate
-
-```
-
-```
 2. Migrate
 php artisan migrate
-```
-
-```
 3. Db:seed
 Lưu dữ liệu vào bảng
 ```
