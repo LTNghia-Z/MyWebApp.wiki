@@ -35,17 +35,17 @@ Giúp xây dựng các ứng dụng theo mô hình MVC một cách rõ ràng và
 - Controller gọi view, truyền dữ liệu từ backend (Controller) tới giao diện client.
 
 - Vai trò quan trọng của Blade trong việc tạo giao diện dễ tái sử dụng và có cấu trúc — như kế thừa layout, sử dụng directive, và in biến an toàn.
-<img width="1906" height="920" alt="image" src="https://github.com/user-attachments/assets/2ac22a7c-497d-4368-973a-aea61bf93b3c" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/99daf977-383a-499c-b9ee-7b409adca880" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3bd68b0d-1c7a-4341-a689-36356fd15aa3" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fa84b242-59cd-4174-a6ae-c5e8d682b707" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bdad4e40-b0b8-4449-95f1-414a00ebe593" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/216b8853-bbcf-46db-b5f9-32b86689bae9" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dea08566-2a7b-4211-8c63-efb3ac6114d9" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/73f0dd18-c46c-48ff-86f2-d7e860faed8f" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4a611f54-34dd-48a1-af91-db7abafaf544" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e8478fbf-5ab5-4b4f-bea7-4d95e8a0bc8b" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/996d2227-42b3-4a0e-8594-b7f07e18cd27" />
+<img width="1906" height="500" alt="image" src="https://github.com/user-attachments/assets/2ac22a7c-497d-4368-973a-aea61bf93b3c" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/99daf977-383a-499c-b9ee-7b409adca880" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/3bd68b0d-1c7a-4341-a689-36356fd15aa3" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/fa84b242-59cd-4174-a6ae-c5e8d682b707" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/bdad4e40-b0b8-4449-95f1-414a00ebe593" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/216b8853-bbcf-46db-b5f9-32b86689bae9" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/dea08566-2a7b-4211-8c63-efb3ac6114d9" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/73f0dd18-c46c-48ff-86f2-d7e860faed8f" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/4a611f54-34dd-48a1-af91-db7abafaf544" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/e8478fbf-5ab5-4b4f-bea7-4d95e8a0bc8b" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/996d2227-42b3-4a0e-8594-b7f07e18cd27" />
 
 
 
