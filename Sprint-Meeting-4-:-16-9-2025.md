@@ -68,10 +68,11 @@ php artisan migrate
 3. Db:seed
 Lưu dữ liệu vào bảng
 php artisan db:seed
+```
 Customer::create([
     'name' => 'Lại Tuấn Nghĩa',
     'email' => 'Nghia123@gmail.com',
     'phone' => '0952740486',
     'address' => 'Mỹ Đình, Hà Nội'
 ]);
-
+```
