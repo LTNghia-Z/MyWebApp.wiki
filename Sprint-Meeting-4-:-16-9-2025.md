@@ -33,7 +33,6 @@ class Account extends Authenticatable
         'address' => 'array', // Laravel sẽ tự chuyển JSON ↔ array
     ];
 
-    // 🔗 Một tài khoản có nhiều đơn hàng
     public function orders() {
         return $this->hasMany(Order::class);
     }
