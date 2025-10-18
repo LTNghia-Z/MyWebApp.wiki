@@ -155,7 +155,9 @@ class FoodController extends Controller
 }
 
 ```
-<img width="1115" height="696" alt="image" src="https://github.com/user-attachments/assets/6401f41c-0a01-4e06-8d33-6875612e8660" />
+<img width="1115" height="500" alt="image" src="https://github.com/user-attachments/assets/6401f41c-0a01-4e06-8d33-6875612e8660" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/17d6b5fc-942c-4426-af05-f41f0f21c7e0" />
+
 CURD đơn hàng
 ```
 <?php
