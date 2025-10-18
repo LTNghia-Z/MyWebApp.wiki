@@ -94,6 +94,6 @@ Route::post('/register', [AuthApiController::class, 'register']);
 ```
 
 Demo
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/617fe7aa-395d-4c9c-8544-bdcb5a674a12" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb432bb8-8ddb-4d12-9f11-1be5749e2267" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/617fe7aa-395d-4c9c-8544-bdcb5a674a12" />
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/eb432bb8-8ddb-4d12-9f11-1be5749e2267" />
 
