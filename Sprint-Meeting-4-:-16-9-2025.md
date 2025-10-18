@@ -7,6 +7,7 @@
 Ví dụ: Php artisan make:model Customer 
 
 code
+Model Account
 ```
 namespace App\Models;
 
@@ -39,6 +40,7 @@ class Account extends Authenticatable
 }
 
 ```
+Model Food
 ```
 namespace App\Models;
 
@@ -63,6 +65,7 @@ class Food extends Model
 }
 
 ```
+Model Order
 ```
 namespace App\Models;
 
@@ -95,6 +98,7 @@ class Order extends Model
 }
 
 ```
+Model OrderItem 
 ```
 namespace App\Models;
 
