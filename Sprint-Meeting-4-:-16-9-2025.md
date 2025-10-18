@@ -27,25 +27,33 @@ class Customer extends Model
 Ví dụ: php artisan make:migration create_customers_table
 code
 ```
-new class extends Migration
+return new class extends Migration
 {
+    /**
+     * Run the migrations.
+     */
     public function up(): void
     {
-        Schema::create('customers', function (Blueprint $table) {
+        Schema::create('accounts', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
-            $table->string('email')->unique(); 
+            $table->string('username')->unique();
+            $table->string('email')->unique();
+            $table->string('password');
+            $table->json('address')->nullable();
             $table->string('phone')->nullable();
-            $table->string('address')->nullable();
-            $table->timestamps(); 
+            $table->timestamps();
         });
     }
 
+    /**
+     * Reverse the migrations.
+     */
     public function down(): void
     {
-        Schema::dropIfExists('customers');
+        Schema::dropIfExists('accounts');
     }
 };
+
 ```
 
 # Eloquent ORM
@@ -59,14 +67,6 @@ php artisan key:generate
 php artisan migrate
 3. Db:seed
 Lưu dữ liệu vào bảng
-```
-Customer::create([
-    'name' => 'Lại Tuấn Nghĩa',
-    'email' => 'Nghia123@gmail.com',
-    'phone' => '0952740486',
-    'address' => 'Mỹ Đình, Hà Nội'
-]);
-```
 php artisan db:seed
 Tổng kết: chụp màn hình
 
