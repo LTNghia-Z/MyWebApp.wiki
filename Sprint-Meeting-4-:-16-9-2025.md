@@ -182,10 +182,9 @@ php artisan migrate
 Lưu dữ liệu vào bảng
 php artisan db:seed
 ```
-Customer::create([
-    'name' => 'Lại Tuấn Nghĩa',
-    'email' => 'Nghia123@gmail.com',
-    'phone' => '0952740486',
-    'address' => 'Mỹ Đình, Hà Nội'
+$order = Order::create([
+    'account_id' => 1,
+    'total_price' => 250000,
+    'status' => 'pending',
 ]);
 ```
